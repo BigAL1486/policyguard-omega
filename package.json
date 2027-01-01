@@ -1,0 +1,16 @@
+{
+  "name": "policyguard-omega",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Durable, zero-hallucination returns and refunds resolution agent built on Future AGI Omega.",
+  "scripts": {
+    "start": "node server.mjs",
+    "eval": "node src/evals.mjs",
+    "eval:offline": "POLICYGUARD_OFFLINE=1 node src/evals.mjs",
+    "test": "node src/test-durability.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.17.3",
+    "@future-agi/omega-memory": "^1.17.3"
+  }
+}
